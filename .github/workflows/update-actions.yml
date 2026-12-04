@@ -10,6 +10,7 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
+      packages: read # o callable pede; sem isso o run morre em startup_failure
       id-token: write # OIDC do Infisical
     uses: mri-Qbox-Brasil/workflows/.github/workflows/callable-update-actions.yml@main
     secrets:
